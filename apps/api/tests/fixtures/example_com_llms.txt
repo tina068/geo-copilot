@@ -1,0 +1,15 @@
+# XT-100 Smart Watch - Future Tech
+> High-performance smartwatch with heart rate monitoring, GPS, and 7-day battery life.
+
+## Product Overview
+The XT-100 is a high-performance smartwatch designed for sports enthusiasts. Features advanced heart rate monitoring, precise GPS, and 7-day battery.
+
+## Key Specs
+- Display: 1.43" AMOLED 466×466
+- Battery: 500mAh, 7 days typical
+- Water resistance: 5ATM
+- Sensors: Heart rate, SpO2, Accelerometer
+
+## Related Links
+- [Official Product Page](https://example.com/product/xt-100)
+- [User Manual](https://example.com/support/xt-100-manual)
